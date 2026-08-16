@@ -1,0 +1,5 @@
+SHA256 checksums for files linked in README.md
+Verified against Content-Length on download1.gigabyte.com on 2026-08-16.
+
+70f5189ae3ec95013dd04f3e1007fd9a0146cc682a9972264eae3b23d0b4b883  mb_bios_b360m-power_8a1fag01_f17a.zip
+cb7efeec2e3a046841a070826817e486674e4dffb8371e282156441d38506054  mb_manual_b360m-power_1001_e.pdf
